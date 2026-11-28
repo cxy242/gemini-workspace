@@ -107,7 +107,7 @@ jobs:
                 "core": []
               }
             }
-          prompt: '/gemini-triage'
+          prompt: '/repo-triage'
 
   label:
     runs-on: 'ubuntu-latest'

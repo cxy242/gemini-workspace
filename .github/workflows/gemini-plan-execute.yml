@@ -129,4 +129,4 @@ jobs:
                 "core": []
               }
             }
-          prompt: '/gemini-plan-execute'
+          prompt: '/repo-plan-execute'

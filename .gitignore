@@ -1,5 +1,4 @@
-# gemini-cli settings
-.gemini/
-
-# GitHub App credentials
-gha-creds-*.json
+# Gemini CLI runtime artifacts (keep .gemini/commands/ tracked)
+.gemini/*
+!.gemini/commands/
+!.gemini/commands/*.toml
